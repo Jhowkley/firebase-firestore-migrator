@@ -1,0 +1,8 @@
+node_modules/
+
+origem-key.json
+destino-key.json
+
+# Logs 
+.DS_Store
+npm-debug.log

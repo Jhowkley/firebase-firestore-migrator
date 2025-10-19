@@ -1,0 +1,12 @@
+{
+  "type": "service_account",
+  "project_id": "ID-DO-PROJETO-ORIGEM",
+  "private_key_id": "abc123def456ghi789jkl012mno345pqr678stu",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nCOLE SUA CHAVE PRIVADA DO PROJETO DE ORIGEM AQUI\nELA É MUITO LONGA E COMEÇA COM ESSA LINHA\nE TERMINA COM A LINHA ABAIXO\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-xxxxx@ID-DO-PROJETO-ORIGEM.iam.gserviceaccount.com",
+  "client_id": "123456789012345678901",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-xxxxx%40ID-DO-PROJETO-ORIGEM.iam.gserviceaccount.com"
+}
