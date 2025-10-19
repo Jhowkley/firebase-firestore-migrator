@@ -18,8 +18,8 @@ O Firebase não permite a exportação ou importação de dados do Firestore no 
 
 1.  **Clone este repositório:**
     ```bash
-    git clone https://github.com/SEU-USUARIO/NOME-DO-SEU-REPO.git
-    cd NOME-DO-SEU-REPO
+    git clone git@github.com:Jhowkley/firebase-firestore-migrator.git
+    cd firebase-firestore-migrator
     ```
 
 2.  **Instale as dependências:**
